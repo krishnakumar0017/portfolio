@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Projects — Krishnakumar T</title>
+  <link href="style.css" rel="stylesheet" />
+</head>
+<body>
+<header class="site-header">
+  <div class="nav-inner">
+    <div class="brand">
+      <div class="logo"><img src="assets/profile.jpg" alt="logo" style="width:100%;height:100%;object-fit:cover"></div>
+      <h1>Krishnakumar T</h1>
+    </div>
+
+    <nav class="main-nav">
+      <a href="index.html" >Home</a>
+      <a href="skills.html" >Skills</a>
+      <a href="education.html" >Education</a>
+      <a href="projects.html" class="active">Projects</a>
+      <a href="certifications.html" >Certifications</a>
+      <a href="contact.html" >Contact</a>
+    </nav>
+
+    <!-- CSS-only hamburger for mobile -->
+    <input type="checkbox" id="nav-toggle" class="hamburger" />
+    <label for="nav-toggle" class="hamburger-label" aria-hidden="true">
+      <span></span>
+    </label>
+  </div>
+
+  <!-- mobile menu (controlled by checkbox) -->
+  <div class="container" style="max-width:var(--max-width);">
+    <div class="mobile-menu" aria-hidden="true">
+      <a href="index.html">Home</a>
+      <a href="skills.html">Skills</a>
+      <a href="education.html">Education</a>
+      <a href="projects.html">Projects</a>
+      <a href="certifications.html">Certifications</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </div>
+</header>
+
+  <main class="container">
+    <section class="card">
+      <div class="section-title"><h3>Projects</h3></div>
+      <p class="section-desc">Selected academic and applied projects demonstrating applied AI/ML and engineering practices.</p>
+
+      <div style="margin-top:12px">
+        <div class="project">
+          <div class="meta"><p>Vision • CV</p></div>
+          <div class="body">
+            <h4>Handwritten Digit Recognition (Webcam + CNN)</h4>
+            <p>Live digit capture via webcam, preprocessing with OpenCV and classification using a lightweight CNN trained on MNIST. Includes GUI for testing and accuracy reporting.</p>
+            <p><strong>Key tech:</strong> Python, OpenCV, TensorFlow/Keras</p>
+          </div>
+        </div>
+
+        <div class="project">
+          <div class="meta"><p>Speech • NLP</p></div>
+          <div class="body">
+            <h4>Voice-to-Voice Real-Time Language Translator</h4>
+            <p>Records speech, performs on-device or cloud translation, and plays back the translated audio. Prototype focused on low-latency pipeline and UX for language switching.</p>
+            <p><strong>Key tech:</strong> Python, Speech SDKs, GUI toolkit</p>
+          </div>
+        </div>
+
+        <div class="project">
+          <div class="meta"><p>Generative • UX</p></div>
+          <div class="body">
+            <h4>AI-Powered Kitchen Redesign System</h4>
+            <p>Prototype assistant that uses image inputs and rule-based recommendations to generate modular kitchen layout suggestions. Useful for design prototyping and client demos.</p>
+            <p><strong>Key tech:</strong> Image processing, rule-based engine, minimal web UI</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer">© Krishnakumar T — Projects</footer>
+  </main>
+</body>
+</html>

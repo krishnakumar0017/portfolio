@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jerome Christopher J | Portfolio</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: linear-gradient(120deg, #0f0c29, #302b63, #24243e);
+      color: #f0f0f0;
+      line-height: 1.6;
+      transition: all 0.3s ease;
+      text-align: center;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    /* HEADER */
+    header {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: rgba(0, 0, 0, 0.7);
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+      padding: 15px 40px;
+      z-index: 100;
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid #00bfff;
+    }
+
+    header h1 {
+      position: absolute;
+      left: 40px;
+      color: #00bfff;
+      font-size: 24px;
+      letter-spacing: 1px;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 15px;
+    }
+
+    nav ul li button {
+      background: #00bfff;
+      border: none;
+      padding: 10px 18px;
+      border-radius: 6px;
+      color: white;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.4s;
+      box-shadow: 0 0 8px #00bfff;
+    }
+
+    nav ul li button:hover {
+      background: #008ac9;
+      box-shadow: 0 0 15px #00ffff;
+      transform: scale(1.05);
+    }
+
+    /* SECTIONS */
+    .section {
+      display: none;
+      padding: 100px 20px 60px 20px;
+      min-height: 100vh;
+      animation: fadeSlide 0.7s ease forwards;
+    }
+
+    .active {
+      display: block;
+    }
+
+    .profile-img {
+      width: 180px;
+      border-radius: 50%;
+      border: 4px solid #00bfff;
+      box-shadow: 0 0 25px #00ffff;
+      margin-bottom: 20px;
+    }
+
+    h2 {
+      color: #00ffff;
+      margin-bottom: 20px;
+      text-shadow: 1px 1px 8px #00bfff;
+      font-size: 2.5rem;
+    }
+
+    p {
+      max-width: 700px;
+      margin: auto;
+      line-height: 1.6;
+      text-align: justify;
+    }
+
+    .box {
+      background: rgba(0, 0, 0, 0.7);
+      padding: 25px;
+      margin: 20px auto;
+      border-radius: 15px;
+      max-width: 700px;
+      box-shadow: 0 0 12px #00bfff;
+      transition: 0.3s;
+    }
+
+    .box:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 0 20px #00ffff;
+    }
+
+    .btn {
+      padding: 10px 22px;
+      background: #00bfff;
+      color: white;
+      border-radius: 8px;
+      font-weight: 600;
+      text-decoration: none;
+      display: inline-block;
+      margin: 10px;
+      box-shadow: 0 0 8px #00bfff;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #008ac9;
+      box-shadow: 0 0 15px #00ffff;
+      transform: scale(1.05);
+    }
+
+    ul {
+      text-align: left;
+      max-width: 500px;
+      margin: 10px auto;
+    }
+
+    ul li {
+      margin: 5px 0;
+    }
+
+    @keyframes fadeSlide {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 768px) {
+      header {
+        justify-content: center;
+        padding: 15px 20px;
+      }
+
+      header h1 {
+        position: static;
+        margin-right: auto;
+        font-size: 20px;
+      }
+
+      nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+      }
+
+      .profile-img {
+        width: 150px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>Jerome Christopher J</h1>
+    <nav>
+      <ul>
+        <li><button onclick="showSection('home')">Home</button></li>
+        <li><button onclick="showSection('education')">Education</button></li>
+        <li><button onclick="showSection('skills')">Skills</button></li>
+        <li><button onclick="showSection('projects')">Projects</button></li>
+        <li><button onclick="showSection('resume')">Resume</button></li>
+        <li><button onclick="showSection('contact')">Contact</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- HOME -->
+  <section id="home" class="section active">
+    <img src="your-photo.jpg" alt="Jerome Christopher J" class="profile-img">
+    <h2>About Me</h2>
+    <p>
+      I am <b>Jerome Christopher J</b>, B.Tech in Artificial Intelligence and Machine Learning at
+      <b>K. Ramakrishnan College of Technology</b>. I build intelligent systems using <b>Deep Learning</b>
+      and <b>Generative AI</b> solving real-world problems. Experienced in computer vision and AI automation,
+      aspiring to be an innovative <b>AI Engineer</b>.
+    </p>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education" class="section">
+    <h2>Education</h2>
+    <div class="box">
+      <h3>K. Ramakrishnan College of Technology (2022 - 2026)</h3>
+      <p>B.Tech in Artificial Intelligence and Machine Learning | CGPA: 7.98</p>
+    </div>
+    <div class="box">
+      <h3>Sacred Heart Higher Secondary School (2021 - 2022)</h3>
+      <p>HSC | Percentage: 83.33%</p>
+    </div>
+    <div class="box">
+      <h3>St. Arnold's Matriculation School (2019 - 2020)</h3>
+      <p>SSLC | Percentage: 93.6%</p>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section">
+    <h2>Skills</h2>
+    <div class="box">
+      <h3>Technical Skills</h3>
+      <ul>
+        <li>Python, HTML, CSS, Java</li>
+        <li>Deep Learning & Generative AI</li>
+        <li>TensorFlow, PyTorch, OpenCV</li>
+        <li>Machine Learning Models</li>
+      </ul>
+    </div>
+    <div class="box">
+      <h3>Soft Skills</h3>
+      <ul>
+        <li>Problem Solving</li>
+        <li>Communication</li>
+        <li>Team Collaboration</li>
+        <li>Creativity & Innovation</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section">
+    <h2>Projects</h2>
+    <div class="box">
+      <h3>Handwritten Digit Recognition Using Webcam</h3>
+      <p>Captures handwritten digits in real time using OpenCV and CNN trained on MNIST.</p>
+      <a href="digit_code.html" class="btn">Code</a>
+      <a href="digit_output.html" class="btn">Output</a>
+    </div>
+
+    <div class="box">
+      <h3>Go-with-the-Flow: Motion Controllable Video Diffusion</h3>
+      <p>Creates motion-controllable animations from static images using noise warping.</p>
+      <a href="flow_code.html" class="btn">Code</a>
+      <a href="flow_output.html" class="btn">Output</a>
+    </div>
+
+    <div class="box">
+      <h3>AI-Powered Real-Time Speech-to-Subtitle Assistant</h3>
+      <p>Converts real-time speech into subtitles to assist the hearing impaired.</p>
+      <a href="speech_code.html" class="btn">Code</a>
+      <a href="speech_output.html" class="btn">Output</a>
+    </div>
+  </section>
+
+  <!-- RESUME -->
+  <section id="resume" class="section">
+    <h2>Resume</h2>
+    <p>You can download my resume below:</p>
+    <a href="Jerome_Resume.pdf" class="btn" download>Download Resume</a>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section">
+    <h2>Contact</h2>
+    <p>Email: jerome@example.com</p>
+    <p>Phone: +91 9876543210</p>
+    <p>LinkedIn: <a href="https://www.linkedin.com/in/jerome" target="_blank" class="btn">Profile</a></p>
+    <p>GitHub: <a href="https://github.com/jerome" target="_blank" class="btn">Repo</a></p>
+  </section>
+
+  <script>
+    function showSection(id) {
+      const sections = document.querySelectorAll('.section');
+      sections.forEach(sec => sec.classList.remove('active'));
+      document.getElementById(id).classList.add('active');
+      window.scrollTo(0, 0);
+    }
+  </script>
+</body>
+</html>
